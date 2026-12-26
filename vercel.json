@@ -1,1 +1,1 @@
-{"functions":{"api/gpt.py":{"maxDuration":60}},"routes":[{"src":"/api/webhook","dest":"/api/gpt"}]}
+{"functions":{"api/skin.py":{"maxDuration":60}},"routes":[{"src":"/api/webhook","dest":"/api/skin"}]}
