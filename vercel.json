@@ -1,1 +1,1 @@
-{"functions":{"api/skin.py":{"maxDuration":60}},"routes":[{"src":"/api/webhook","dest":"/api/skin"}]}
+{"functions":{"api/settings.py":{"maxDuration":60}},"routes":[{"src":"/api/webhook","dest":"/api/settings"}]}
